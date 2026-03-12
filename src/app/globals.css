@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111111;
+  --color-background-light: #F6F6F6;
+  --color-secondary-text: #666666;
+  --color-border-gray: #ECECEC;
+  --font-display: "Inter", sans-serif;
+}
+
+body {
+  @apply font-display text-primary bg-white;
+}
