@@ -30,7 +30,7 @@ export default function Navbar() {
       >
         <div className="flex items-center gap-2">
           <span className="material-symbols-outlined text-primary text-3xl">account_balance</span>
-          <span className="text-lg font-bold tracking-tight text-primary">Dinesh Valecha & Associates</span>
+          <span className="text-lg font-bold tracking-tight text-primary">Kumar Associates</span>
         </div>
         
         {/* Desktop Navigation */}

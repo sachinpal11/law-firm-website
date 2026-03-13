@@ -24,8 +24,8 @@ export default function Home() {
               <Link href="/contact" className="bg-primary text-white px-8 py-4 rounded-full font-bold text-base w-full sm:w-auto hover:opacity-90 transition-opacity whitespace-nowrap">
                 Book Consultation
               </Link>
-              <a href="tel:09953790920" className="bg-white border border-border-gray text-primary px-8 py-4 rounded-full font-bold text-base w-full sm:w-auto hover:bg-slate-50 transition-colors whitespace-nowrap">
-                Call Now: 099537 90920
+              <a href="tel:+919876543210" className="bg-white border border-border-gray text-primary px-8 py-4 rounded-full font-bold text-base w-full sm:w-auto hover:bg-slate-50 transition-colors whitespace-nowrap">
+                Call Now: +91 98765 43210
               </a>
             </div>
           </SlideUp>
@@ -44,10 +44,10 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
             <SlideUp>
               <h2 className="text-4xl font-bold mb-6 leading-tight text-primary">
-                About Dinesh Valecha &amp; Associates
+                About Kumar Associates
               </h2>
               <p className="text-secondary-text text-lg mb-4">
-                Dinesh Valecha &amp; Associates is a trusted accounting firm based in Janakpuri, New Delhi. The firm provides professional services in taxation, GST registration, business compliance, trademark registration, and startup valuation.
+                Kumar Associates is a trusted accounting firm based in Janakpuri, New Delhi. The firm provides professional services in taxation, GST registration, business compliance, trademark registration, and startup valuation.
               </p>
               <p className="text-secondary-text text-lg mb-8">
                 With a strong focus on professionalism and regulatory compliance, the firm helps businesses operate smoothly while maintaining financial accuracy.
@@ -201,7 +201,7 @@ export default function Home() {
             <SlideUp>
               <div className="max-w-xl">
                 <h2 className="text-4xl font-bold mb-4">Client Reviews</h2>
-                <p className="text-gray-300 text-lg">Hear what our clients have to say about working with Dinesh Valecha &amp; Associates.</p>
+                <p className="text-gray-300 text-lg">Hear what our clients have to say about working with Kumar Associates.</p>
               </div>
             </SlideUp>
             <FadeIn delay={0.2}>
@@ -271,7 +271,7 @@ export default function Home() {
                     </div>
                     <div>
                       <p className="font-bold text-primary">Phone</p>
-                      <p className="text-secondary-text">099537 90920</p>
+                      <p className="text-secondary-text">+91 98765 43210</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">

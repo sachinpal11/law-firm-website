@@ -19,7 +19,7 @@ export default function Contact() {
               <span className="material-symbols-outlined text-primary text-3xl">phone_in_talk</span>
               <div>
                 <h3 className="text-lg font-bold text-primary">Phone</h3>
-                <p className="text-secondary-text mt-1">099537 90920</p>
+                <p className="text-secondary-text mt-1">+91 98765 43210</p>
                 <p className="text-secondary-text text-xs mt-2 uppercase tracking-widest font-semibold">Mon-Fri, 9am - 6pm</p>
               </div>
             </div>
@@ -29,7 +29,7 @@ export default function Contact() {
               <span className="material-symbols-outlined text-primary text-3xl">mail</span>
               <div>
                 <h3 className="text-lg font-bold text-primary">Email</h3>
-                <p className="text-secondary-text mt-1">contact@dineshvalecha.com</p>
+                <p className="text-secondary-text mt-1">contact@kumarassociates.com</p>
                 <p className="text-secondary-text text-xs mt-2 uppercase tracking-widest font-semibold">24/7 Response Support</p>
               </div>
             </div>
@@ -93,7 +93,7 @@ export default function Contact() {
                     <span className="material-symbols-outlined">location_on</span>
                   </div>
                   <div>
-                    <p className="font-bold text-sm text-primary">Dinesh Valecha &amp; Associates</p>
+                    <p className="font-bold text-sm text-primary">Kumar Associates</p>
                     <p className="text-xs text-secondary-text">Janakpuri, New Delhi</p>
                   </div>
                 </div>

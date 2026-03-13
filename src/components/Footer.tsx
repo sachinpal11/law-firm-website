@@ -9,7 +9,7 @@ export default function Footer() {
           <FadeIn className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-6">
               <span className="material-symbols-outlined text-3xl">account_balance</span>
-              <span className="text-xl font-bold tracking-tight">Dinesh Valecha & Associates</span>
+              <span className="text-xl font-bold tracking-tight">Kumar Associates</span>
             </div>
             <p className="text-secondary-text max-w-sm">
               Professional accounting, GST, taxation, and compliance services for startups, businesses, and individuals.
@@ -35,18 +35,18 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="material-symbols-outlined text-lg">call</span>
-                099537 90920
+                +91 98765 43210
               </li>
               <li className="flex items-center gap-2">
                 <span className="material-symbols-outlined text-lg">mail</span>
-                contact@dineshvalecha.com
+                contact@kumarassociates.com
               </li>
             </ul>
           </FadeIn>
         </div>
         
         <FadeIn delay={0.6} className="flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-secondary-text">
-          <p>© 2024 Dinesh Valecha & Associates. All rights reserved.</p>
+          <p>© 2024 Kumar Associates. All rights reserved.</p>
           <div className="flex gap-8">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>

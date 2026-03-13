@@ -16,7 +16,7 @@ export default function AboutUs() {
         </FadeIn>
         <SlideUp delay={0.1}>
           <div className="max-w-2xl">
-            <h1 className="text-primary text-5xl font-black leading-tight tracking-[-0.033em] mb-4">About Dinesh Valecha &amp; Associates</h1>
+            <h1 className="text-primary text-5xl font-black leading-tight tracking-[-0.033em] mb-4">About Kumar Associates</h1>
             <p className="text-secondary-text text-lg font-normal leading-relaxed">
               A legacy of financial excellence, built on precision and professional integrity. For years, we have been the vanguard of compliance and accounting for our clients.
             </p>
@@ -40,13 +40,13 @@ export default function AboutUs() {
             <h2 className="text-3xl font-bold text-primary">Our Story</h2>
             <div className="space-y-4 text-secondary-text leading-relaxed">
               <p>
-                Founded on the principles of unwavering financial advocacy, Dinesh Valecha &amp; Associates has evolved into a premier Chartered Accountant firm. Our history is defined by a commitment to accuracy and a relentless pursuit of business growth for our clients.
+                Founded on the principles of unwavering financial advocacy, Kumar Associates has evolved into a premier Chartered Accountant firm. Our history is defined by a commitment to accuracy and a relentless pursuit of business growth for our clients.
               </p>
               <p>
                 What began as a small collective of ambitious financial experts has grown into a multi-disciplinary powerhouse in New Delhi. We believe that accounting is more than just ledgers; it&rsquo;s about securing the structure and prosperity of the companies we serve.
               </p>
               <p>
-                Today, Dinesh Valecha &amp; Associates stands as a beacon of reliability in a complex regulatory landscape, offering sophisticated tax and compliance solutions tailored to each client&rsquo;s unique journey.
+                Today, Kumar Associates stands as a beacon of reliability in a complex regulatory landscape, offering sophisticated tax and compliance solutions tailored to each client&rsquo;s unique journey.
               </p>
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function AboutUs() {
               <img alt="Founding Partner Portrait" className="w-full h-full object-cover" data-alt="Professional portrait of founder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBfRP616nW8-C7ul7hGlozBMc5dkOyyr3_3tMlyVRB6MLadsDanGIQ9N7L9ZjGoZE69rcP5JaGIzz05p7jh_7OwbsQjt3-3r9KYPvUWqnB1Weduk8YMiTG3EWDgot4KdqUvO7VuNALFq_gFyqv9Ks0hhSSbgdfdc04320l7YhfBnArEuT3SNCSDhIcMAEq-AaBjIPOamn6noXloSjbWrY9xozbzyttv39zANk2zWWnLAMJJiq736G-V32t1h-rRW57uSGeDK0RpMby"/>
             </div>
             <div className="text-left">
-              <p className="text-lg font-bold text-white">Dinesh Valecha</p>
+              <p className="text-lg font-bold text-white">Rajesh Kumar</p>
               <p className="text-sm text-gray-300 uppercase tracking-widest">Chartered Accountant</p>
             </div>
           </div>
